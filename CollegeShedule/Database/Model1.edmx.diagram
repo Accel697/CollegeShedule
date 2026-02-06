@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="01e4d49a5fc7404b91fa6c8c4e2a11ae" Name="Diagram1">
+        <EntityTypeShape EntityType="collegeModel.Classroom" Width="1.5" PointX="3.75" PointY="12.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.ClassroomEquipment" Width="1.5" PointX="6" PointY="12.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.ClassroomType" Width="1.5" PointX="1.5" PointY="12.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Couple" Width="1.5" PointX="3.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Curriculum" Width="1.5" PointX="3" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.DayOfWeek" Width="1.5" PointX="3.75" PointY="15.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Discipline" Width="1.5" PointX="0.75" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.EducationForm" Width="1.5" PointX="3.75" PointY="25.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Equipment" Width="1.5" PointX="3.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Grade" Width="1.5" PointX="8.25" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.LibraryItem" Width="1.5" PointX="6" PointY="21.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.LibraryLoan" Width="1.5" PointX="8.25" PointY="25" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Qualification" Width="1.5" PointX="1.5" PointY="9.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Schedule" Width="1.5" PointX="6" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Specialty" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Student" Width="1.5" PointX="6" PointY="24.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.StudyGroup" Width="1.5" PointX="3.75" PointY="18.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="collegeModel.Teacher" Width="1.5" PointX="3.75" PointY="21.125" IsExpanded="true" />
+        <AssociationConnector Association="collegeModel.FK_Classroom_ClassroomType" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_ClassroomEquipment_Classroom" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Schedule_Classroom" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_ClassroomEquipment_Equipment" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Schedule_Couple" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Curriculum_Discipline" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Curriculum_Specialty" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Schedule_DayOfWeek" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Schedule_Discipline" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Student_EducationForm" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Grade_Schedule" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Grade_Student" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_LibraryLoan_LibraryItem" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_LibraryLoan_Student" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Specialty_Qualification" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Schedule_StudyGroup" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Schedule_Teacher" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_StudyGroup_Specialty" ManuallyRouted="false" />
+        <AssociationConnector Association="collegeModel.FK_Student_StudyGroup" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
