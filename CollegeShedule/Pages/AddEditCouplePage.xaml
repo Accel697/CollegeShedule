@@ -17,6 +17,26 @@
 
         <StackPanel Grid.Column="1" HorizontalAlignment="Center">
             <TextBlock Text="{Binding StudyGroup.title, StringFormat='Расписание группы: \{0}'}" FontSize="16" HorizontalAlignment="Center" Margin="0, 10"/>
+
+            <TextBlock Text="Предмет:"/>
+            <ComboBox Name="cbDiscipline" SelectedValue="{Binding discipline_id}" SelectedValuePath="id" DisplayMemberPath="title"/>
+
+            <TextBlock Text="Преподаватель:"/>
+            <ComboBox Name="cbTeacher" SelectedValue="{Binding teacher_id}" SelectedValuePath="id" DisplayMemberPath="full_name"/>
+
+            <TextBlock Text="Аудитория:"/>
+            <ComboBox Name="cbClassroom" SelectedValue="{Binding classroom_id}" SelectedValuePath="id" DisplayMemberPath="number"/>
+
+            <TextBlock Text="День недели:"/>
+            <ComboBox Name="cbDay" SelectedValue="{Binding day_of_week_id}" SelectedValuePath="id" DisplayMemberPath="title"/>
+
+            <TextBlock Text="Время:"/>
+            <ComboBox Name="cbTime" SelectedValue="{Binding couple_id}" SelectedValuePath="id" DisplayMemberPath="duration"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button x:Name="btnDelete" Content="Удалить" Click="btnDelete_Click" Visibility="Collapsed" Margin="10"/>
+                <Button x:Name="btnSave" Content="Сохранить" Click="btnSave_Click" Margin="10"/>
+            </StackPanel>
         </StackPanel>
     </Grid>
 </Page>
